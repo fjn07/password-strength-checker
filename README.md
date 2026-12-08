@@ -1,5 +1,4 @@
 # password-strength-checker
-Live link: [paste GitHub Pages link here]
 
 Run locally: Download the website folder and open index.html in a web browser. No installation needed.
 
