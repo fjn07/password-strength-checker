@@ -1,0 +1,38 @@
+:root{--bg:#f4f6fb;--card:#fff;--text:#1d2433;--accent:#3b5bdb;--muted:#5c667a;--code:#161b2e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:var(--accent);color:#fff;text-align:center;padding:2rem 1rem 0}
+header h1{margin:0}
+header p{margin:.3rem 0 1rem;opacity:.9}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;padding-bottom:.75rem}
+nav a{color:#fff;text-decoration:none;padding:.4rem .8rem;border-radius:6px}
+nav a:hover{background:rgba(255,255,255,.2)}
+main{max-width:800px;margin:0 auto;padding:1rem}
+section{background:var(--card);border-radius:10px;padding:1.2rem 1.5rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h2{color:var(--accent);margin-top:0}
+pre{background:var(--code);color:#e6ecff;padding:1rem;border-radius:8px;overflow-x:auto;font-size:.9rem}
+code{background:#e8ecf7;padding:.1rem .3rem;border-radius:4px}
+pre code{background:none;padding:0}
+a{color:var(--accent)}
+.tags span{display:inline-block;background:#e8ecf7;color:var(--accent);padding:.2rem .7rem;border-radius:999px;margin:.2rem;font-size:.9rem}
+input[type=text]{width:100%;padding:.7rem;font-size:1.1rem;border:2px solid #c9d0e4;border-radius:8px}
+.big{font-weight:bold;font-size:1.2rem}
+.bar{height:14px;background:#e1e5f0;border-radius:7px;overflow:hidden}
+#fill{height:100%;width:0;background:#e03131;transition:width .3s,background .3s}
+#checks{list-style:none;padding:0}
+#checks li{padding:.15rem 0;color:var(--muted)}
+#checks li.ok{color:#2b8a3e}
+footer{text-align:center;color:var(--muted);padding:1.5rem}
+.menu{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+button{font:inherit;cursor:pointer;border:none;border-radius:8px;padding:.6rem 1rem;background:#e8ecf7;color:var(--accent);font-weight:600}
+button:hover{background:#d5dcf2}
+.menubtn.active,#checkbtn{background:var(--accent);color:#fff}
+#checkbtn{margin-top:.6rem}
+#clearbtn{margin-top:.8rem}
+.panel{margin-top:.5rem}
+.tag-weak{color:#e03131;font-weight:bold}.tag-medium{color:#f08c00;font-weight:bold}.tag-strong{color:#2b8a3e;font-weight:bold}
+.yes{color:#2b8a3e}.no{color:#e03131}
+table.log{border-collapse:collapse;width:100%}
+table.log th,table.log td{border:1px solid #c9d0e4;padding:.4rem .6rem;text-align:left}
+table.log th{background:var(--accent);color:#fff}

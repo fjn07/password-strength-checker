@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password Strength Checker | C++ Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Password Strength Checker</h1>
+  <p>A C++ console program that rates passwords and keeps a log of results</p>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#demo">Try It</a>
+    <a href="#sample">Sample Run</a>
+    <a href="#code">Code</a>
+    <a href="#run">How to Run</a>
+    <a href="#credits">Credits</a>
+  </nav>
+</header>
+<main>
+<section id="overview">
+  <h2>Overview</h2>
+  <p><strong>Project title:</strong> Password Strength Checker</p>
+  <p><strong>Purpose:</strong> Many people use weak passwords without knowing why they are weak. This program checks a password against six rules, gives a score out of 6, rates it Weak, Medium, or Strong, and tells the user exactly what to fix.</p>
+  <p><strong>Intended audience:</strong> Students and everyday users who want quick, easy feedback on their passwords.</p>
+  <p><strong>Created by:</strong> [Your Name] &middot; [Course Name] &middot; [Semester]</p>
+</section>
+
+<section id="features">
+  <h2>Features</h2>
+  <ul>
+    <li>Menu-driven program: check a password, view past results, or quit</li>
+    <li>Checks length (8+ and 12+), uppercase, lowercase, numbers, and symbols</li>
+    <li>Gives a score from 0 to 6 and a Weak / Medium / Strong rating</li>
+    <li>Shows personalized tips for anything missing</li>
+    <li>Saves each result to <code>password_log.txt</code> (never the password itself) and totals the ratings</li>
+  </ul>
+  <h3>C++ topics used</h3>
+  <div class="tags">
+    <span>Input/Output</span><span>Selection</span><span>Boolean expressions</span>
+    <span>Repetition</span><span>Functions</span><span>Void functions</span>
+    <span>1D arrays</span><span>Strings</span><span>Sequential access files</span>
+  </div>
+</section>
+
+<section id="demo">
+  <h2>Try It</h2>
+  <p>This is a JavaScript version of the C++ menu and scoring rules. Pick an option below, just like in the console program. Your text never leaves this page, and only the length, score, and rating are saved (like the log file).</p>
+  <div class="menu">
+    <button class="menubtn" data-opt="1">1. Check a password</button>
+    <button class="menubtn" data-opt="2">2. View past results</button>
+    <button class="menubtn" data-opt="3">3. Quit</button>
+  </div>
+
+  <div class="panel" id="panel-1" hidden>
+    <input type="text" id="pw" placeholder="Enter a password to check" autocomplete="off">
+    <button id="checkbtn">Check</button>
+    <div id="result"></div>
+  </div>
+
+  <div class="panel" id="panel-2" hidden>
+    <div id="log"></div>
+    <button id="clearbtn">Clear log</button>
+  </div>
+
+  <div class="panel" id="panel-3" hidden>
+    <p class="big">Goodbye!</p>
+    <p>Choose option 1 or 2 to keep going.</p>
+  </div>
+</section>
+
+<section id="sample">
+  <h2>Sample Run</h2>
+  <pre>===== Password Strength Checker =====
+1. Check a password
+2. View past results
+3. Quit
+Choose an option: 1
+
+Enter a password to check: hello
+
+--- Results ---
+Length (5 characters): Too short (need 8+)
+Uppercase letter: No
+Lowercase letter: Yes
+Number:           No
+Symbol:           No
+Score: 1 out of 6
+Rating: Weak
+
+Tips to improve:
+ - Use at least 8 characters
+ - Add an uppercase letter
+ - Add a number
+ - Add a symbol like ! @ # $</pre>
+  <p>[Optional: add a screenshot of your own program running here, saved in an <code>images</code> folder.]</p>
+</section>
+
+<section id="code">
+  <h2>Code Highlights</h2>
+  <p>Each rule is a boolean function that loops through the characters and returns true as soon as it finds a match:</p>
+  <pre>bool hasDigit(string pw)
+{
+    for (int i = 0; i &lt; pw.length(); i++)
+    {
+        if (isdigit(pw[i]))
+            return true;
+    }
+    return false;
+}</pre>
+  <p>The score adds one point for each rule that passes:</p>
+  <pre>int calculateScore(string pw)
+{
+    int score = 0;
+    if (pw.length() &gt;= MIN_LENGTH)  score++;
+    if (pw.length() &gt;= GOOD_LENGTH) score++;
+    if (hasUppercase(pw)) score++;
+    if (hasLowercase(pw)) score++;
+    if (hasDigit(pw))     score++;
+    if (hasSymbol(pw))    score++;
+    return score;
+}</pre>
+  <p>Full source: <a href="password_checker.cpp">password_checker.cpp</a></p>
+</section>
+
+<section id="run">
+  <h2>How to Run</h2>
+  <h3>The C++ program</h3>
+  <pre>g++ password_checker.cpp -o password_checker
+./password_checker</pre>
+  <h3>This website</h3>
+  <p>Download the <code>website</code> folder and open <code>index.html</code> in any browser. No installation is needed.</p>
+  <p>Live link: [paste your GitHub Pages link here] &middot; Source: [paste your GitHub repository link here]</p>
+</section>
+
+<section id="credits">
+  <h2>Credits and Acknowledgements</h2>
+  <ul>
+    <li><strong>AI tools:</strong> Claude (by Anthropic) was used to help write the C++ program and to build this website, including the HTML, CSS, and JavaScript. I reviewed the code and can explain how it works.</li>
+    <li><strong>Templates and images:</strong> None used. The design is custom CSS with system fonts.</li>
+    <li><strong>External resources:</strong> The C++ <code>&lt;cctype&gt;</code>, <code>&lt;fstream&gt;</code>, and <code>&lt;string&gt;</code> standard libraries.</li>
+  </ul>
+</section>
+</main>
+<footer>Password Strength Checker &middot; C++ Project &middot; [Your Name]</footer>
+<script src="script.js"></script>
+</body>
+</html>
