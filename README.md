@@ -1,6 +1,6 @@
 # Password Strength Checker
  
-**Author:** Firstson
+**Author:** Firstson Noussoukpoe
 
 **Course:** COSC 175, Fall 2026
  
