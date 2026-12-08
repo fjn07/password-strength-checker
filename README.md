@@ -112,7 +112,8 @@ This project includes an optional website with an overview, features, a sample r
 - **Run locally:** Download the `website` folder and open `index.html` in a web browser. No installation is needed.
 - **Files:** `index.html`, `style.css`, `script.js`, `password_checker.cpp`
 
-<img width="1318" height="750" alt="Screenshot 2026-12-07 at 10 35 09 PM" src="https://github.com/user-attachments/assets/05ed6e20-4919-4e0a-a94c-06b1de29bb9c" />
+<img width="1469" height="830" alt="Screenshot 2026-12-08 at 4 26 40 AM" src="https://github.com/user-attachments/assets/bdb38b83-67f3-4b1d-9392-3ede46016e76" />
+
 
 
 
