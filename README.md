@@ -1,6 +1,7 @@
 # Password Strength Checker
  
 **Author:** Firstson
+
 **Course:** COSC 175, Fall 2026
  
 ## Project Purpose
